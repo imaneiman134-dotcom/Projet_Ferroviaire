@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.scContextFile org.eventb.core.accurate="true" org.eventb.core.configuration="org.eventb.core.fwd;de.prob.symbolic.ctxBase">
+    <org.eventb.core.scExtendsContext name="'" org.eventb.core.scTarget="/Projet_Ferroviaire/Ctx_0.bcc|org.eventb.core.scContextFile#Ctx_0" org.eventb.core.source="/Projet_Ferroviaire/Ctx_1.buc|org.eventb.core.contextFile#Ctx_1|org.eventb.core.extendsContext#'"/>
+    <org.eventb.core.scInternalContext name="Ctx_0">
+        <org.eventb.core.scAxiom name="'" org.eventb.core.label="axm1" org.eventb.core.predicate="Reseau∈TRONCONS ↔ TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Ctx_0.buc|org.eventb.core.contextFile#Ctx_0|org.eventb.core.axiom#*" org.eventb.core.theorem="false"/>
+        <org.eventb.core.scAxiom name="(" org.eventb.core.label="axm2" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))" org.eventb.core.source="/Projet_Ferroviaire/Ctx_0.buc|org.eventb.core.contextFile#Ctx_0|org.eventb.core.axiom#+" org.eventb.core.theorem="false"/>
+        <org.eventb.core.scCarrierSet name="TRAINS" org.eventb.core.source="/Projet_Ferroviaire/Ctx_0.buc|org.eventb.core.contextFile#Ctx_0|org.eventb.core.carrierSet#(" org.eventb.core.type="ℙ(TRAINS)"/>
+        <org.eventb.core.scCarrierSet name="TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Ctx_0.buc|org.eventb.core.contextFile#Ctx_0|org.eventb.core.carrierSet#'" org.eventb.core.type="ℙ(TRONCONS)"/>
+        <org.eventb.core.scConstant de.prob.symbolic.symbolicAttribute="false" name="Reseau" org.eventb.core.source="/Projet_Ferroviaire/Ctx_0.buc|org.eventb.core.contextFile#Ctx_0|org.eventb.core.constant#)" org.eventb.core.type="ℙ(TRONCONS×TRONCONS)"/>
+    </org.eventb.core.scInternalContext>
+    <org.eventb.core.scAxiom name="Ctx_1" org.eventb.core.label="axm1" org.eventb.core.predicate="entree_arret∈ARRETS → TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Ctx_1.buc|org.eventb.core.contextFile#Ctx_1|org.eventb.core.axiom#+" org.eventb.core.theorem="false"/>
+    <org.eventb.core.scAxiom name="Ctx_2" org.eventb.core.label="axm2" org.eventb.core.predicate="sortie_arret∈ARRETS → TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Ctx_1.buc|org.eventb.core.contextFile#Ctx_1|org.eventb.core.axiom#," org.eventb.core.theorem="false"/>
+    <org.eventb.core.scConstant de.prob.symbolic.symbolicAttribute="false" name="sortie_arret" org.eventb.core.source="/Projet_Ferroviaire/Ctx_1.buc|org.eventb.core.contextFile#Ctx_1|org.eventb.core.constant#*" org.eventb.core.type="ℙ(ARRETS×TRONCONS)"/>
+    <org.eventb.core.scCarrierSet name="ARRETS" org.eventb.core.source="/Projet_Ferroviaire/Ctx_1.buc|org.eventb.core.contextFile#Ctx_1|org.eventb.core.carrierSet#(" org.eventb.core.type="ℙ(ARRETS)"/>
+    <org.eventb.core.scConstant de.prob.symbolic.symbolicAttribute="false" name="entree_arret" org.eventb.core.source="/Projet_Ferroviaire/Ctx_1.buc|org.eventb.core.contextFile#Ctx_1|org.eventb.core.constant#)" org.eventb.core.type="ℙ(ARRETS×TRONCONS)"/>
+</org.eventb.core.scContextFile>
