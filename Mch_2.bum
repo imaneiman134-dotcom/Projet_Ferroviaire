@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.machineFile org.eventb.core.configuration="org.eventb.core.fwd" version="5">
+    <org.eventb.core.refinesMachine name="(" org.eventb.core.target="Mch_1"/>
+    <org.eventb.core.seesContext name=")" org.eventb.core.target="Ctx_1"/>
+    <org.eventb.core.variable name="*" org.eventb.core.identifier="tete_t"/>
+    <org.eventb.core.variable name="+" org.eventb.core.identifier="queue_t"/>
+    <org.eventb.core.variable name="," org.eventb.core.identifier="arret_t"/>
+    <org.eventb.core.variable name="-" org.eventb.core.identifier="dest_t"/>
+    <org.eventb.core.variable name="." org.eventb.core.identifier="route_len"/>
+    <org.eventb.core.variable name="/" org.eventb.core.identifier="route_t"/>
+    <org.eventb.core.invariant name="inv1" org.eventb.core.label="inv1" org.eventb.core.predicate="dest_t ∈ dom(tete_t) → ARRETS" org.eventb.core.theorem="false"/>
+    <org.eventb.core.invariant name="inv2" org.eventb.core.label="inv2" org.eventb.core.predicate="route_len ∈ dom(tete_t) → ℕ1" org.eventb.core.theorem="false"/>
+    <org.eventb.core.invariant name="inv3" org.eventb.core.label="inv3" org.eventb.core.predicate="route_t ∈ dom(tete_t) → (ℕ1 ⇸ TRONCONS)" org.eventb.core.theorem="false"/>
+    <org.eventb.core.invariant name="inv4" org.eventb.core.label="inv4" org.eventb.core.predicate="∀t · t ∈ dom(tete_t) ⇒ route_t(t) ∈ 1‥route_len(t) → TRONCONS" org.eventb.core.theorem="false"/>
+    <org.eventb.core.invariant name="inv5" org.eventb.core.label="inv5" org.eventb.core.predicate="∀t · t ∈ dom(tete_t) ⇒ route_t(t)(1) = tete_t(t)" org.eventb.core.theorem="false"/>
+    <org.eventb.core.invariant name="inv6" org.eventb.core.label="inv6" org.eventb.core.predicate="∀t, i · t ∈ dom(tete_t) ∧ i ∈ 1‥(route_len(t) − 1) ⇒ (route_t(t)(i) ↦ route_t(t)(i + 1)) ∈ Reseau" org.eventb.core.theorem="false"/>
+    <org.eventb.core.event name="'" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="INITIALISATION">
+        <org.eventb.core.action name="'" org.eventb.core.assignment="tete_t ≔ ∅" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="act_q" org.eventb.core.assignment="queue_t ≔ ∅" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="arret_t :∈ TRAINS → ARRETS" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="dest_t ≔ ∅" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="route_len ≔ ∅" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="act_rt" org.eventb.core.assignment="route_t ≔ ∅" org.eventb.core.label="act6"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="evt_qa" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="quitter_arret">
+        <org.eventb.core.refinesEvent name="ref_qa" org.eventb.core.target="quitter_arret"/>
+        <org.eventb.core.parameter name="prm_qa1" org.eventb.core.identifier="t"/>
+        <org.eventb.core.parameter name="prm_qa2" org.eventb.core.identifier="d"/>
+        <org.eventb.core.guard name="grd_qa1" org.eventb.core.label="grd1" org.eventb.core.predicate="t ∈ dom(arret_t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_qa2" org.eventb.core.label="grd2" org.eventb.core.predicate="d ∈ ARRETS" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_qa3" org.eventb.core.label="grd3" org.eventb.core.predicate="sortie_arret(arret_t(t)) ∉ ran(tete_t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_qa4" org.eventb.core.label="grd4" org.eventb.core.predicate="sortie_arret(arret_t(t)) ∉ ran(queue_t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.action name="act_qa1" org.eventb.core.assignment="arret_t ≔ {t} ⩤ arret_t" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="act_qa2" org.eventb.core.assignment="tete_t(t) ≔ sortie_arret(arret_t(t))" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="act_qa3" org.eventb.core.assignment="queue_t(t) ≔ sortie_arret(arret_t(t))" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="act_qa4" org.eventb.core.assignment="dest_t(t) ≔ d" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="act_qa5" org.eventb.core.assignment="route_len(t) ≔ 1" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="act_qa6" org.eventb.core.assignment="route_t(t) ≔ {1 ↦ sortie_arret(arret_t(t))}" org.eventb.core.label="act6"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="evt_ar" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="affecter_route">
+        <org.eventb.core.parameter name="prm_ar1" org.eventb.core.identifier="t"/>
+        <org.eventb.core.parameter name="prm_ar2" org.eventb.core.identifier="r"/>
+        <org.eventb.core.parameter name="prm_ar3" org.eventb.core.identifier="n"/>
+        <org.eventb.core.guard name="grd_ar1" org.eventb.core.label="grd1" org.eventb.core.predicate="t ∈ dom(tete_t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_ar2" org.eventb.core.label="grd2" org.eventb.core.predicate="n ∈ ℕ1" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_ar3" org.eventb.core.label="grd3" org.eventb.core.predicate="r ∈ 1‥n → TRONCONS" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_ar4" org.eventb.core.label="grd4" org.eventb.core.predicate="r(1) = tete_t(t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_ar5" org.eventb.core.label="grd5" org.eventb.core.predicate="∀i · i ∈ 1‥(n − 1) ⇒ (r(i) ↦ r(i + 1)) ∈ Reseau" org.eventb.core.theorem="false"/>
+        <org.eventb.core.action name="act_ar1" org.eventb.core.assignment="route_len(t) ≔ n" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="act_ar2" org.eventb.core.assignment="route_t(t) ≔ r" org.eventb.core.label="act2"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="evt_et" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="entrer_troncon">
+        <org.eventb.core.refinesEvent name="ref_et" org.eventb.core.target="entrer_troncon"/>
+        <org.eventb.core.parameter name="prm_et1" org.eventb.core.identifier="t"/>
+        <org.eventb.core.parameter name="prm_et2" org.eventb.core.identifier="tr"/>
+        <org.eventb.core.guard name="grd_et1" org.eventb.core.label="grd1" org.eventb.core.predicate="t ∈ dom(tete_t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_et2" org.eventb.core.label="grd2" org.eventb.core.predicate="tete_t(t) = queue_t(t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_et3" org.eventb.core.label="grd3" org.eventb.core.predicate="route_len(t) ≥ 2" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_et4" org.eventb.core.label="grd4" org.eventb.core.predicate="tr = route_t(t)(2)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_et5" org.eventb.core.label="grd5" org.eventb.core.predicate="tr ∉ ran(tete_t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_et6" org.eventb.core.label="grd6" org.eventb.core.predicate="tr ∉ ran(queue_t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.action name="act_et1" org.eventb.core.assignment="tete_t(t) ≔ tr" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="act_et2" org.eventb.core.assignment="route_len(t) ≔ route_len(t) − 1" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="act_et3" org.eventb.core.assignment="route_t(t) ≔ {i ↦ j ∣ i ∈ 1‥(route_len(t) − 1) ∧ j = route_t(t)(i + 1)}" org.eventb.core.label="act3"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="evt_lt" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="liberer_troncon">
+        <org.eventb.core.refinesEvent name="ref_lt" org.eventb.core.target="liberer_troncon"/>
+        <org.eventb.core.parameter name="prm_lt1" org.eventb.core.identifier="t"/>
+        <org.eventb.core.guard name="grd_lt1" org.eventb.core.label="grd1" org.eventb.core.predicate="t ∈ dom(tete_t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_lt2" org.eventb.core.label="grd2" org.eventb.core.predicate="queue_t(t) ≠ tete_t(t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.action name="act_lt1" org.eventb.core.assignment="queue_t(t) ≔ tete_t(t)" org.eventb.core.label="act1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="evt_ea" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="entrer_arret">
+        <org.eventb.core.refinesEvent name="ref_ea" org.eventb.core.target="entrer_arret"/>
+        <org.eventb.core.parameter name="prm_ea1" org.eventb.core.identifier="t"/>
+        <org.eventb.core.parameter name="prm_ea2" org.eventb.core.identifier="a"/>
+        <org.eventb.core.guard name="grd_ea1" org.eventb.core.label="grd1" org.eventb.core.predicate="t ∈ dom(tete_t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_ea2" org.eventb.core.label="grd2" org.eventb.core.predicate="tete_t(t) = queue_t(t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_ea3" org.eventb.core.label="grd3" org.eventb.core.predicate="a = dest_t(t)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.guard name="grd_ea4" org.eventb.core.label="grd4" org.eventb.core.predicate="tete_t(t) = entree_arret(a)" org.eventb.core.theorem="false"/>
+        <org.eventb.core.action name="act_ea1" org.eventb.core.assignment="tete_t ≔ {t} ⩤ tete_t" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="act_ea2" org.eventb.core.assignment="queue_t ≔ {t} ⩤ queue_t" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name="act_ea3" org.eventb.core.assignment="arret_t(t) ≔ a" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="act_ea4" org.eventb.core.assignment="dest_t ≔ {t} ⩤ dest_t" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="act_ea5" org.eventb.core.assignment="route_len ≔ {t} ⩤ route_len" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="act_ea6" org.eventb.core.assignment="route_t ≔ {t} ⩤ route_t" org.eventb.core.label="act6"/>
+    </org.eventb.core.event>
+</org.eventb.core.machineFile>
