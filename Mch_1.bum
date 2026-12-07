@@ -39,6 +39,8 @@
         <org.eventb.core.action name="+" org.eventb.core.assignment="arret_t ≔ {t} ⩤ arret_t" org.eventb.core.label="act1"/>
         <org.eventb.core.action name="," org.eventb.core.assignment="tete_t(t) ≔ sortie_arret(arret_t(t))" org.eventb.core.label="act2"/>
         <org.eventb.core.action name="-" org.eventb.core.assignment="queue_t(t) ≔ sortie_arret(arret_t(t))" org.eventb.core.label="act3"/>
+        <org.eventb.core.refinesEvent name="." org.eventb.core.target="entrer_reseau"/>
+        <org.eventb.core.witness name="/" org.eventb.core.label="tr" org.eventb.core.predicate="tr = sortie_arret(arret_t(t))"/>
     </org.eventb.core.event>
     <org.eventb.core.event name="3" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="entrer_arret">
         <org.eventb.core.parameter name="'" org.eventb.core.identifier="t"/>
@@ -49,5 +51,6 @@
         <org.eventb.core.action name="," org.eventb.core.assignment="tete_t ≔ {t} ⩤ tete_t" org.eventb.core.label="act1"/>
         <org.eventb.core.action name="-" org.eventb.core.assignment="queue_t ≔ {t} ⩤ queue_t" org.eventb.core.label="act2"/>
         <org.eventb.core.action name="." org.eventb.core.assignment="arret_t(t) ≔ a" org.eventb.core.label="act3"/>
+        <org.eventb.core.refinesEvent name="/" org.eventb.core.target="sortir_reseau"/>
     </org.eventb.core.event>
 </org.eventb.core.machineFile>
