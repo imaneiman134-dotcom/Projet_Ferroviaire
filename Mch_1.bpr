@@ -82,13 +82,13 @@
         <org.eventb.core.lang name="L"/>
         <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
             <org.eventb.core.prAnte name="'">
-                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p9" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p8" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
                 <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p5" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p21"/>
                 <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p2" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p22"/>
                 <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
                     <org.eventb.core.prAnte name="'">
                         <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p23"/>
-                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p8,p15,p6,p3,p16,p18,p7,p11,p4,p12,p19,p13,p1,p17,p14,p10,p20,p21,p22">
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p7,p15,p6,p3,p16,p18,p9,p11,p4,p12,p19,p13,p1,p17,p14,p10,p20,p21,p22">
                             <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
                         </org.eventb.core.prRule>
                     </org.eventb.core.prAnte>
@@ -109,12 +109,12 @@
         <org.eventb.core.prPred name="p4" org.eventb.core.predicate="dom(arret_t)∩dom(tete_t)=(∅ ⦂ ℙ(TRAINS))"/>
         <org.eventb.core.prPred name="p5" org.eventb.core.predicate="tr∉ran(tete_t)"/>
         <org.eventb.core.prPred name="p6" org.eventb.core.predicate="sortie_arret∈ARRETS → TRONCONS"/>
-        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒tete_t(t)=queue_t(t)∨queue_t(t) ↦ tete_t(t)∈Reseau"/>
         <org.eventb.core.prPred name="p0" org.eventb.core.predicate="dom(arret_t)∪dom(tete_t{t ↦ tr})=TRAINS"/>
         <org.eventb.core.prPred name="p20" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧¬t1=t2⇒¬tete_t(t1)=queue_t(t2)"/>
-        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
-        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
         <org.eventb.core.prPred name="p23" org.eventb.core.predicate="Reseau∈TRONCONS ↔ TRONCONS"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒queue_t(t) ↦ tete_t(t)∈Reseau∪(id ⦂ ℙ(TRONCONS×TRONCONS))"/>
         <org.eventb.core.prPred name="p10" org.eventb.core.predicate="tete_t(t) ↦ tr∈Reseau"/>
         <org.eventb.core.prPred name="p22" org.eventb.core.predicate="¬tr∈ran(queue_t)"/>
         <org.eventb.core.prPred name="p11" org.eventb.core.predicate="arret_t∈TRAINS ⇸ ARRETS"/>
@@ -127,8 +127,8 @@
         <org.eventb.core.prPred name="p17" org.eventb.core.predicate="t∈dom(queue_t)"/>
         <org.eventb.core.prPred name="p18" org.eventb.core.predicate="dom(tete_t)=dom(queue_t)"/>
         <org.eventb.core.prPred name="p19" org.eventb.core.predicate="t∈dom(tete_t)"/>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalML:1"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
         <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/grd2/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
@@ -197,11 +197,11 @@
         <org.eventb.core.prPred name="p10" org.eventb.core.predicate="arret_t(t)∈ARRETS"/>
         <org.eventb.core.prExpr name="e0" org.eventb.core.expression="ARRETS"/>
         <org.eventb.core.prReas name="r4" org.eventb.core.prRID="org.eventb.core.seqprover.funImgGoal"/>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r3" org.eventb.core.prRID="org.eventb.core.seqprover.conj:0"/>
         <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL4"/>
-        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
         <org.eventb.core.prReas name="r5" org.eventb.core.prRID="org.eventb.core.seqprover.totalDom:2"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r6" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
         <org.eventb.core.prReas name="r7" org.eventb.core.prRID="org.eventb.core.seqprover.isFunGoal"/>
     </org.eventb.core.prProof>
@@ -242,21 +242,21 @@
         <org.eventb.core.prPred name="p8" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(tete_t)">
             <org.eventb.core.prIdent name="tete_t" org.eventb.core.type="ℙ(TRAINS×TRONCONS)"/>
         </org.eventb.core.prPred>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL4"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/inv1/INV" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
         <org.eventb.core.lang name="L"/>
         <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
             <org.eventb.core.prAnte name="'">
-                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p17"/>
-                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p18"/>
-                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p6" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p19"/>
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p9" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p17"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p6" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p18"/>
+                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p5" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p19"/>
                 <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
                     <org.eventb.core.prAnte name="'">
                         <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p20"/>
-                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p9,p14,p4,p1,p15,p16,p5,p11,p2,p12,p3,p8,p13,p17,p18,p19">
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p8,p14,p4,p1,p15,p16,p10,p11,p2,p12,p3,p7,p13,p17,p18,p19">
                             <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
                         </org.eventb.core.prRule>
                     </org.eventb.core.prAnte>
@@ -276,14 +276,14 @@
         <org.eventb.core.prPred name="p3" org.eventb.core.predicate="t∈dom(arret_t)"/>
         <org.eventb.core.prPred name="p4" org.eventb.core.predicate="sortie_arret∈ARRETS → TRONCONS"/>
         <org.eventb.core.prPred name="p18" org.eventb.core.predicate="¬sortie_arret(arret_t(t))∈ran(tete_t)"/>
-        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒tete_t(t)=queue_t(t)∨queue_t(t) ↦ tete_t(t)∈Reseau"/>
-        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(queue_t)"/>
-        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(tete_t)"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(queue_t)"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(tete_t)"/>
         <org.eventb.core.prPred name="p17" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧¬t1=t2⇒¬tete_t(t1)=queue_t(t2)"/>
-        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="arret_t(t)∈dom(sortie_arret)"/>
-        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
-        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="arret_t(t)∈dom(sortie_arret)"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
         <org.eventb.core.prPred name="p20" org.eventb.core.predicate="Reseau∈TRONCONS ↔ TRONCONS"/>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒queue_t(t) ↦ tete_t(t)∈Reseau∪(id ⦂ ℙ(TRONCONS×TRONCONS))"/>
         <org.eventb.core.prPred name="p11" org.eventb.core.predicate="arret_t∈TRAINS ⇸ ARRETS"/>
         <org.eventb.core.prPred name="p12" org.eventb.core.predicate="dom(arret_t)∪dom(tete_t)=TRAINS"/>
         <org.eventb.core.prPred name="p13" org.eventb.core.predicate="sortie_arret∈ARRETS ⇸ TRONCONS"/>
@@ -291,9 +291,9 @@
         <org.eventb.core.prPred name="p15" org.eventb.core.predicate="queue_t∈TRAINS ⤔ TRONCONS"/>
         <org.eventb.core.prPred name="p19" org.eventb.core.predicate="¬sortie_arret(arret_t(t))∈ran(queue_t)"/>
         <org.eventb.core.prPred name="p16" org.eventb.core.predicate="dom(tete_t)=dom(queue_t)"/>
-        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalML:1"/>
         <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/inv3/INV" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3,p4" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
         <org.eventb.core.lang name="L"/>
@@ -330,9 +330,9 @@
         <org.eventb.core.prPred name="p8" org.eventb.core.predicate="¬sortie_arret(arret_t(t))∈ran(queue_t)"/>
         <org.eventb.core.prPred name="p9" org.eventb.core.predicate="(dom(arret_t) ∖ {t})∪dom(tete_t{t ↦ sortie_arret(arret_t(t))})=TRAINS"/>
         <org.eventb.core.prPred name="p4" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(tete_t)"/>
-        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalPP:1"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/act2/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3,p4" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
         <org.eventb.core.lang name="L"/>
@@ -378,8 +378,8 @@
             <org.eventb.core.prIdent name="queue_t" org.eventb.core.type="ℙ(TRAINS×TRONCONS)"/>
         </org.eventb.core.prPred>
         <org.eventb.core.prPred name="p5" org.eventb.core.predicate="⊤∧⊤∧⊤∧⊤"/>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL4"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/act3/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3,p4" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
@@ -426,8 +426,8 @@
             <org.eventb.core.prIdent name="queue_t" org.eventb.core.type="ℙ(TRAINS×TRONCONS)"/>
         </org.eventb.core.prPred>
         <org.eventb.core.prPred name="p5" org.eventb.core.predicate="⊤∧⊤∧⊤∧⊤"/>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL4"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/tete_t/EQL" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prHyps="">
@@ -689,11 +689,11 @@
         <org.eventb.core.prPred name="p9" org.eventb.core.predicate="a∈dom(entree_arret)"/>
         <org.eventb.core.prPred name="p3" org.eventb.core.predicate="t∈dom(tete_t)"/>
         <org.eventb.core.prExpr name="e0" org.eventb.core.expression="ARRETS"/>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r3" org.eventb.core.prRID="org.eventb.core.seqprover.conj:0"/>
         <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL4"/>
-        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
         <org.eventb.core.prReas name="r4" org.eventb.core.prRID="org.eventb.core.seqprover.totalDom:2"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r5" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
         <org.eventb.core.prReas name="r6" org.eventb.core.prRID="org.eventb.core.seqprover.isFunGoal"/>
     </org.eventb.core.prProof>
@@ -701,11 +701,11 @@
         <org.eventb.core.lang name="L"/>
         <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
             <org.eventb.core.prAnte name="'">
-                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p8" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
                 <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
                     <org.eventb.core.prAnte name="'">
                         <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p21"/>
-                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p7,p14,p4,p2,p15,p18,p5,p9,p3,p10,p19,p11,p1,p16,p13,p12,p17,p6,p20">
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p6,p14,p4,p2,p15,p18,p8,p9,p3,p10,p19,p11,p1,p16,p13,p12,p17,p5,p20">
                             <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
                         </org.eventb.core.prRule>
                     </org.eventb.core.prAnte>
@@ -724,12 +724,12 @@
         <org.eventb.core.prPred name="p2" org.eventb.core.predicate="tete_t∈TRAINS ⤔ TRONCONS"/>
         <org.eventb.core.prPred name="p3" org.eventb.core.predicate="dom(arret_t)∩dom(tete_t)=(∅ ⦂ ℙ(TRAINS))"/>
         <org.eventb.core.prPred name="p4" org.eventb.core.predicate="sortie_arret∈ARRETS → TRONCONS"/>
-        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒tete_t(t)=queue_t(t)∨queue_t(t) ↦ tete_t(t)∈Reseau"/>
-        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="entree_arret∈ARRETS ⇸ TRONCONS"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="entree_arret∈ARRETS ⇸ TRONCONS"/>
         <org.eventb.core.prPred name="p20" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧¬t1=t2⇒¬tete_t(t1)=queue_t(t2)"/>
-        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
-        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
         <org.eventb.core.prPred name="p21" org.eventb.core.predicate="Reseau∈TRONCONS ↔ TRONCONS"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒queue_t(t) ↦ tete_t(t)∈Reseau∪(id ⦂ ℙ(TRONCONS×TRONCONS))"/>
         <org.eventb.core.prPred name="p9" org.eventb.core.predicate="arret_t∈TRAINS ⇸ ARRETS"/>
         <org.eventb.core.prPred name="p10" org.eventb.core.predicate="dom(arret_t)∪dom(tete_t)=TRAINS"/>
         <org.eventb.core.prPred name="p11" org.eventb.core.predicate="tete_t(t)=queue_t(t)"/>
@@ -742,19 +742,19 @@
         <org.eventb.core.prPred name="p0" org.eventb.core.predicate="arret_t{t ↦ a}∈TRAINS ⇸ ARRETS"/>
         <org.eventb.core.prPred name="p18" org.eventb.core.predicate="dom(tete_t)=dom(queue_t)"/>
         <org.eventb.core.prPred name="p19" org.eventb.core.predicate="t∈dom(tete_t)"/>
-        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalML:1"/>
         <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="entrer_arret/inv3/INV" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
         <org.eventb.core.lang name="L"/>
         <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="">
             <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p21">
-                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p8" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
                 <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
                     <org.eventb.core.prAnte name="'">
                         <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p22"/>
-                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p21" org.eventb.core.prHyps="p7,p14,p4,p2,p15,p18,p5,p9,p3,p10,p19,p11,p1,p16,p13,p12,p17,p6,p20">
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p21" org.eventb.core.prHyps="p6,p14,p4,p2,p15,p18,p8,p9,p3,p10,p19,p11,p1,p16,p13,p12,p17,p5,p20">
                             <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
                         </org.eventb.core.prRule>
                     </org.eventb.core.prAnte>
@@ -774,12 +774,12 @@
         <org.eventb.core.prPred name="p3" org.eventb.core.predicate="dom(arret_t)∩dom(tete_t)=(∅ ⦂ ℙ(TRAINS))"/>
         <org.eventb.core.prPred name="p4" org.eventb.core.predicate="sortie_arret∈ARRETS → TRONCONS"/>
         <org.eventb.core.prPred name="p21" org.eventb.core.predicate="dom(arret_t{t ↦ a})∪(dom(tete_t) ∖ {t})=TRAINS"/>
-        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒tete_t(t)=queue_t(t)∨queue_t(t) ↦ tete_t(t)∈Reseau"/>
-        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="entree_arret∈ARRETS ⇸ TRONCONS"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="entree_arret∈ARRETS ⇸ TRONCONS"/>
         <org.eventb.core.prPred name="p20" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧¬t1=t2⇒¬tete_t(t1)=queue_t(t2)"/>
-        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
-        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
         <org.eventb.core.prPred name="p22" org.eventb.core.predicate="Reseau∈TRONCONS ↔ TRONCONS"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒queue_t(t) ↦ tete_t(t)∈Reseau∪(id ⦂ ℙ(TRONCONS×TRONCONS))"/>
         <org.eventb.core.prPred name="p9" org.eventb.core.predicate="arret_t∈TRAINS ⇸ ARRETS"/>
         <org.eventb.core.prPred name="p10" org.eventb.core.predicate="dom(arret_t)∪dom(tete_t)=TRAINS"/>
         <org.eventb.core.prPred name="p11" org.eventb.core.predicate="tete_t(t)=queue_t(t)"/>
@@ -792,9 +792,9 @@
         <org.eventb.core.prPred name="p0" org.eventb.core.predicate="dom(arret_t{t ↦ a})∪dom({t} ⩤ tete_t)=TRAINS"/>
         <org.eventb.core.prPred name="p18" org.eventb.core.predicate="dom(tete_t)=dom(queue_t)"/>
         <org.eventb.core.prPred name="p19" org.eventb.core.predicate="t∈dom(tete_t)"/>
-        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalML:1"/>
         <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="entrer_arret/tete_t/EQL" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prHyps="">
         <org.eventb.core.lang name="L"/>
@@ -875,13 +875,13 @@
         <org.eventb.core.lang name="L"/>
         <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
             <org.eventb.core.prAnte name="'">
-                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p9" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p8" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
                 <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p5" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p21"/>
                 <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p2" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p22"/>
                 <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
                     <org.eventb.core.prAnte name="'">
                         <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p23"/>
-                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p8,p15,p6,p3,p16,p18,p7,p11,p4,p12,p19,p13,p1,p17,p14,p10,p20,p21,p22">
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p7,p15,p6,p3,p16,p18,p9,p11,p4,p12,p19,p13,p1,p17,p14,p10,p20,p21,p22">
                             <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
                         </org.eventb.core.prRule>
                     </org.eventb.core.prAnte>
@@ -902,11 +902,11 @@
         <org.eventb.core.prPred name="p4" org.eventb.core.predicate="dom(arret_t)∩dom(tete_t)=(∅ ⦂ ℙ(TRAINS))"/>
         <org.eventb.core.prPred name="p5" org.eventb.core.predicate="tr∉ran(tete_t)"/>
         <org.eventb.core.prPred name="p6" org.eventb.core.predicate="sortie_arret∈ARRETS → TRONCONS"/>
-        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒tete_t(t)=queue_t(t)∨queue_t(t) ↦ tete_t(t)∈Reseau"/>
         <org.eventb.core.prPred name="p20" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧¬t1=t2⇒¬tete_t(t1)=queue_t(t2)"/>
-        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
-        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
         <org.eventb.core.prPred name="p23" org.eventb.core.predicate="Reseau∈TRONCONS ↔ TRONCONS"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒queue_t(t) ↦ tete_t(t)∈Reseau∪(id ⦂ ℙ(TRONCONS×TRONCONS))"/>
         <org.eventb.core.prPred name="p10" org.eventb.core.predicate="tete_t(t) ↦ tr∈Reseau"/>
         <org.eventb.core.prPred name="p22" org.eventb.core.predicate="¬tr∈ran(queue_t)"/>
         <org.eventb.core.prPred name="p0" org.eventb.core.predicate="dom(arret_t)∩dom(tete_t{t ↦ tr})=(∅ ⦂ ℙ(TRAINS))"/>
@@ -920,8 +920,8 @@
         <org.eventb.core.prPred name="p17" org.eventb.core.predicate="t∈dom(queue_t)"/>
         <org.eventb.core.prPred name="p18" org.eventb.core.predicate="dom(tete_t)=dom(queue_t)"/>
         <org.eventb.core.prPred name="p19" org.eventb.core.predicate="t∈dom(tete_t)"/>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalML:1"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
         <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/inv2/INV" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3,p4" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
@@ -959,19 +959,19 @@
         <org.eventb.core.prPred name="p3" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(queue_t)"/>
         <org.eventb.core.prPred name="p8" org.eventb.core.predicate="¬sortie_arret(arret_t(t))∈ran(queue_t)"/>
         <org.eventb.core.prPred name="p4" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(tete_t)"/>
-        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalPP:1"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="entrer_arret/inv2/INV" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16,p17,p18,p19" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
         <org.eventb.core.lang name="L"/>
         <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="">
             <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p21">
-                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p8" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
                 <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
                     <org.eventb.core.prAnte name="'">
                         <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p22"/>
-                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p21" org.eventb.core.prHyps="p7,p14,p4,p2,p15,p18,p5,p9,p3,p10,p19,p11,p1,p16,p13,p12,p17,p6,p20">
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p21" org.eventb.core.prHyps="p6,p14,p4,p2,p15,p18,p8,p9,p3,p10,p19,p11,p1,p16,p13,p12,p17,p5,p20">
                             <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
                         </org.eventb.core.prRule>
                     </org.eventb.core.prAnte>
@@ -990,12 +990,12 @@
         <org.eventb.core.prPred name="p2" org.eventb.core.predicate="tete_t∈TRAINS ⤔ TRONCONS"/>
         <org.eventb.core.prPred name="p3" org.eventb.core.predicate="dom(arret_t)∩dom(tete_t)=(∅ ⦂ ℙ(TRAINS))"/>
         <org.eventb.core.prPred name="p4" org.eventb.core.predicate="sortie_arret∈ARRETS → TRONCONS"/>
-        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒tete_t(t)=queue_t(t)∨queue_t(t) ↦ tete_t(t)∈Reseau"/>
-        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="entree_arret∈ARRETS ⇸ TRONCONS"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="entree_arret∈ARRETS ⇸ TRONCONS"/>
         <org.eventb.core.prPred name="p20" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧¬t1=t2⇒¬tete_t(t1)=queue_t(t2)"/>
-        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
-        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
         <org.eventb.core.prPred name="p22" org.eventb.core.predicate="Reseau∈TRONCONS ↔ TRONCONS"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒queue_t(t) ↦ tete_t(t)∈Reseau∪(id ⦂ ℙ(TRONCONS×TRONCONS))"/>
         <org.eventb.core.prPred name="p0" org.eventb.core.predicate="dom(arret_t{t ↦ a})∩dom({t} ⩤ tete_t)=(∅ ⦂ ℙ(TRAINS))"/>
         <org.eventb.core.prPred name="p9" org.eventb.core.predicate="arret_t∈TRAINS ⇸ ARRETS"/>
         <org.eventb.core.prPred name="p10" org.eventb.core.predicate="dom(arret_t)∪dom(tete_t)=TRAINS"/>
@@ -1009,21 +1009,21 @@
         <org.eventb.core.prPred name="p17" org.eventb.core.predicate="a∈dom(entree_arret)"/>
         <org.eventb.core.prPred name="p18" org.eventb.core.predicate="dom(tete_t)=dom(queue_t)"/>
         <org.eventb.core.prPred name="p19" org.eventb.core.predicate="t∈dom(tete_t)"/>
-        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalML:1"/>
         <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/grd1/GRD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11,p12,p13,p14,p15,p16" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
         <org.eventb.core.lang name="L"/>
         <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
             <org.eventb.core.prAnte name="'">
-                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p17"/>
-                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p18"/>
-                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p6" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p19"/>
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p9" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p17"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p6" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p18"/>
+                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p5" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p19"/>
                 <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
                     <org.eventb.core.prAnte name="'">
                         <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p20"/>
-                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p9,p14,p4,p1,p15,p16,p5,p11,p2,p12,p3,p8,p13,p17,p18,p19">
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="ML" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p8,p14,p4,p1,p15,p16,p10,p11,p2,p12,p3,p7,p13,p17,p18,p19">
                             <org.eventb.core.prString name=".arg" org.eventb.core.prSValue="0;1:500"/>
                         </org.eventb.core.prRule>
                     </org.eventb.core.prAnte>
@@ -1043,14 +1043,14 @@
         <org.eventb.core.prPred name="p4" org.eventb.core.predicate="sortie_arret∈ARRETS → TRONCONS"/>
         <org.eventb.core.prPred name="p18" org.eventb.core.predicate="¬sortie_arret(arret_t(t))∈ran(tete_t)"/>
         <org.eventb.core.prPred name="p0" org.eventb.core.predicate="t∈TRAINS ∖ dom(tete_t)"/>
-        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒tete_t(t)=queue_t(t)∨queue_t(t) ↦ tete_t(t)∈Reseau"/>
-        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(queue_t)"/>
-        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(tete_t)"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(queue_t)"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(tete_t)"/>
         <org.eventb.core.prPred name="p17" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧¬t1=t2⇒¬tete_t(t1)=queue_t(t2)"/>
-        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="arret_t(t)∈dom(sortie_arret)"/>
-        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
-        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="arret_t(t)∈dom(sortie_arret)"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Reseau∩(id ⦂ ℙ(TRONCONS×TRONCONS))=(∅ ⦂ ℙ(TRONCONS×TRONCONS))"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="∀t1⦂TRAINS,t2⦂TRAINS·t1∈dom(tete_t)∧t2∈dom(queue_t)∧t1≠t2⇒tete_t(t1)≠queue_t(t2)"/>
         <org.eventb.core.prPred name="p20" org.eventb.core.predicate="Reseau∈TRONCONS ↔ TRONCONS"/>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒queue_t(t) ↦ tete_t(t)∈Reseau∪(id ⦂ ℙ(TRONCONS×TRONCONS))"/>
         <org.eventb.core.prPred name="p11" org.eventb.core.predicate="arret_t∈TRAINS ⇸ ARRETS"/>
         <org.eventb.core.prPred name="p12" org.eventb.core.predicate="dom(arret_t)∪dom(tete_t)=TRAINS"/>
         <org.eventb.core.prPred name="p13" org.eventb.core.predicate="sortie_arret∈ARRETS ⇸ TRONCONS"/>
@@ -1058,9 +1058,9 @@
         <org.eventb.core.prPred name="p15" org.eventb.core.predicate="queue_t∈TRAINS ⤔ TRONCONS"/>
         <org.eventb.core.prPred name="p19" org.eventb.core.predicate="¬sortie_arret(arret_t(t))∈ran(queue_t)"/>
         <org.eventb.core.prPred name="p16" org.eventb.core.predicate="dom(tete_t)=dom(queue_t)"/>
-        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="com.clearsy.atelierb.provers.core.externalML:1"/>
         <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/grd2/GRD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p0" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">
         <org.eventb.core.lang name="L"/>
@@ -1339,8 +1339,8 @@
             <org.eventb.core.prIdent name="queue_t" org.eventb.core.type="ℙ(TRAINS×TRONCONS)"/>
         </org.eventb.core.prPred>
         <org.eventb.core.prPred name="p5" org.eventb.core.predicate="⊤∧⊤∧⊤∧⊤"/>
-        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL4"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
         <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
     </org.eventb.core.prProof>
     <org.eventb.core.prProof name="quitter_arret/grd3/GRD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p0" org.eventb.core.prSets="ARRETS,TRAINS,TRONCONS">

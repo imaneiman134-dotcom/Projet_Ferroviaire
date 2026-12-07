@@ -10,7 +10,7 @@
     <org.eventb.core.invariant name="+" org.eventb.core.label="inv1" org.eventb.core.predicate="tete_t ∈ TRAINS ⤔ TRONCONS"/>
     <org.eventb.core.invariant name="," org.eventb.core.label="inv2" org.eventb.core.predicate="queue_t ∈ TRAINS ⤔ TRONCONS"/>
     <org.eventb.core.invariant name="-" org.eventb.core.label="inv3" org.eventb.core.predicate="dom(tete_t) = dom(queue_t)"/>
-    <org.eventb.core.invariant name="." org.eventb.core.label="inv4" org.eventb.core.predicate="∀t · t ∈ dom(tete_t) ⇒ (tete_t(t) = queue_t(t) ∨ (queue_t(t) ↦ tete_t(t)) ∈ Reseau)"/>
+    <org.eventb.core.invariant name="." org.eventb.core.label="inv4" org.eventb.core.predicate="∀t · t ∈ dom(tete_t) ⇒ (queue_t(t) ↦ tete_t(t)) ∈ Reseau ∪ id"/>
     <org.eventb.core.invariant name="/" org.eventb.core.label="inv5" org.eventb.core.predicate="∀t1, t2 · t1 ∈ dom(tete_t) ∧ t2 ∈ dom(queue_t) ∧ t1 ≠ t2 ⇒ tete_t(t1) ≠ queue_t(t2)"/>
     <org.eventb.core.event name="0" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="entrer_troncon">
         <org.eventb.core.parameter name="'" org.eventb.core.identifier="t"/>
