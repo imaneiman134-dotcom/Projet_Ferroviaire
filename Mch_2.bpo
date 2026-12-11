@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<org.eventb.core.poFile org.eventb.core.poStamp="1">
-    <org.eventb.core.poPredicateSet name="CTXHYP" org.eventb.core.poStamp="1">
+<org.eventb.core.poFile org.eventb.core.poStamp="5">
+    <org.eventb.core.poPredicateSet name="CTXHYP" org.eventb.core.poStamp="5">
         <org.eventb.core.poIdentifier name="TRAINS" org.eventb.core.type="ℙ(TRAINS)"/>
         <org.eventb.core.poIdentifier name="TRONCONS" org.eventb.core.type="ℙ(TRONCONS)"/>
         <org.eventb.core.poIdentifier name="Reseau" org.eventb.core.type="ℙ(TRONCONS×TRONCONS)"/>
@@ -13,7 +13,7 @@
         <org.eventb.core.poPredicate name="sortie_arreu" org.eventb.core.predicate="entree_arret∈ARRETS → TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Ctx_1.buc|org.eventb.core.contextFile#Ctx_1|org.eventb.core.axiom#+"/>
         <org.eventb.core.poPredicate name="sortie_arrev" org.eventb.core.predicate="sortie_arret∈ARRETS → TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Ctx_1.buc|org.eventb.core.contextFile#Ctx_1|org.eventb.core.axiom#,"/>
     </org.eventb.core.poPredicateSet>
-    <org.eventb.core.poPredicateSet name="ABSHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poStamp="1">
+    <org.eventb.core.poPredicateSet name="ABSHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poStamp="5">
         <org.eventb.core.poIdentifier name="dest_t" org.eventb.core.type="ℙ(TRAINS×ARRETS)"/>
         <org.eventb.core.poIdentifier name="tete_t" org.eventb.core.type="ℙ(TRAINS×TRONCONS)"/>
         <org.eventb.core.poIdentifier name="queue_t" org.eventb.core.type="ℙ(TRAINS×TRONCONS)"/>
@@ -29,25 +29,25 @@
         <org.eventb.core.poPredicate name="route_leu" org.eventb.core.predicate="dom(arret_t)∩dom(tete_t)=(∅ ⦂ ℙ(TRAINS))" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.invariant#."/>
         <org.eventb.core.poPredicate name="route_lev" org.eventb.core.predicate="dom(arret_t)∪dom(tete_t)=TRAINS" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.invariant#\/"/>
     </org.eventb.core.poPredicateSet>
-    <org.eventb.core.poSequent name="inv4/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Invariant" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="inv4/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Invariant" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒t∈dom(route_t)∧route_t∈TRAINS ⇸ ℙ(ℤ × TRONCONS)∧t∈dom(route_len)∧route_len∈TRAINS ⇸ ℤ" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv4"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv4"/>
         <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="inv5/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Invariant" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="inv5/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Invariant" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_="/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒t∈dom(route_t)∧route_t∈TRAINS ⇸ ℙ(ℤ × TRONCONS)∧1∈dom(route_t(t))∧route_t(t)∈ℤ ⇸ TRONCONS∧tete_t∈TRAINS ⇸ TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv5"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv5"/>
         <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_="/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="inv6/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Invariant" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="inv6/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Invariant" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_&gt;"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t⦂TRAINS,i⦂ℤ·(t∈dom(tete_t)⇒t∈dom(route_len)∧route_len∈TRAINS ⇸ ℤ)∧(t∈dom(tete_t)∧i∈1 ‥ route_len(t) − 1⇒t∈dom(route_t)∧route_t∈TRAINS ⇸ ℙ(ℤ × TRONCONS)∧i∈dom(route_t(t))∧route_t(t)∈ℤ ⇸ TRONCONS∧i+1∈dom(route_t(t)))" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv6"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv6"/>
         <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_&gt;"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="INITIALISATION/inv1/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="INITIALISATION/inv1/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leo"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="(∅ ⦂ ℙ(TRAINS×ARRETS))∈dom(∅ ⦂ ℙ(TRAINS×TRONCONS)) → ARRETS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv1"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#'"/>
@@ -56,7 +56,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#INITIALISATION\/inv1\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD0"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="INITIALISATION/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="INITIALISATION/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leo"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="(∅ ⦂ ℙ(TRAINS×ℤ))∈dom(∅ ⦂ ℙ(TRAINS×TRONCONS)) → ℕ1" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv2"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#'"/>
@@ -65,7 +65,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#INITIALISATION\/inv2\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD1"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="INITIALISATION/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="INITIALISATION/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leo"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="(∅ ⦂ ℙ(TRAINS×ℙ(ℤ×TRONCONS)))∈dom(∅ ⦂ ℙ(TRAINS×TRONCONS)) → (ℕ1 ⇸ TRONCONS)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv3"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#'"/>
@@ -74,7 +74,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#INITIALISATION\/inv3\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD2"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="INITIALISATION/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="INITIALISATION/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leo"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(∅ ⦂ ℙ(TRAINS×TRONCONS))⇒(∅ ⦂ ℙ(TRAINS×ℙ(ℤ×TRONCONS)))(t)∈1 ‥ (∅ ⦂ ℙ(TRAINS×ℤ))(t) → TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv4"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#'"/>
@@ -83,7 +83,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#INITIALISATION\/inv4\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_=|org.eventb.core.poPredicate#PRD3"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="INITIALISATION/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="INITIALISATION/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leo"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(∅ ⦂ ℙ(TRAINS×TRONCONS))⇒(∅ ⦂ ℙ(TRAINS×ℙ(ℤ×TRONCONS)))(t)(1)=(∅ ⦂ ℙ(TRAINS×TRONCONS))(t)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv5"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#'"/>
@@ -92,7 +92,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#INITIALISATION\/inv5\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_&gt;|org.eventb.core.poPredicate#PRD4"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="INITIALISATION/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="INITIALISATION/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leo"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t⦂TRAINS,i⦂ℤ·t∈dom(∅ ⦂ ℙ(TRAINS×TRONCONS))∧i∈1 ‥ (∅ ⦂ ℙ(TRAINS×ℤ))(t) − 1⇒(∅ ⦂ ℙ(TRAINS×ℙ(ℤ×TRONCONS)))(t)(i) ↦ (∅ ⦂ ℙ(TRAINS×ℙ(ℤ×TRONCONS)))(t)(i+1)∈Reseau" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv6"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#'"/>
@@ -110,7 +110,7 @@
         <org.eventb.core.poIdentifier name="queue_t'" org.eventb.core.type="ℙ(TRAINS×TRONCONS)"/>
     </org.eventb.core.poPredicateSet>
     <org.eventb.core.poPredicateSet name="EVTALLHYProute_leo" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTIDENTroute_leo" org.eventb.core.poStamp="0"/>
-    <org.eventb.core.poSequent name="quitter_arret/inv1/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="quitter_arret/inv1/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_lep"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="dest_t{t ↦ d}∈dom(tete_t{t ↦ sortie_arret(arret_t(t))}) → ARRETS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv1"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#2"/>
@@ -119,7 +119,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#quitter_arret\/inv1\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD0"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="quitter_arret/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="quitter_arret/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_lep"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="route_len{t ↦ 1}∈dom(tete_t{t ↦ sortie_arret(arret_t(t))}) → ℕ1" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv2"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#2"/>
@@ -128,7 +128,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#quitter_arret\/inv2\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD1"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="quitter_arret/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="quitter_arret/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_lep"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="route_t{t ↦ {1 ↦ sortie_arret(arret_t(t))}}∈dom(tete_t{t ↦ sortie_arret(arret_t(t))}) → (ℕ1 ⇸ TRONCONS)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv3"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#2"/>
@@ -137,7 +137,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#quitter_arret\/inv3\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD2"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="quitter_arret/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="quitter_arret/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_lep"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS·t0∈dom(tete_t{t ↦ sortie_arret(arret_t(t))})⇒(route_t{t ↦ {1 ↦ sortie_arret(arret_t(t))}})(t0)∈1 ‥ (route_len{t ↦ 1})(t0) → TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv4"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#2"/>
@@ -146,7 +146,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#quitter_arret\/inv4\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_=|org.eventb.core.poPredicate#PRD3"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="quitter_arret/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="quitter_arret/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_lep"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS·t0∈dom(tete_t{t ↦ sortie_arret(arret_t(t))})⇒(route_t{t ↦ {1 ↦ sortie_arret(arret_t(t))}})(t0)(1)=(tete_t{t ↦ sortie_arret(arret_t(t))})(t0)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv5"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#2"/>
@@ -155,7 +155,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#quitter_arret\/inv5\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_&gt;|org.eventb.core.poPredicate#PRD4"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="quitter_arret/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="quitter_arret/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_lep"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS,i⦂ℤ·t0∈dom(tete_t{t ↦ sortie_arret(arret_t(t))})∧i∈1 ‥ (route_len{t ↦ 1})(t0) − 1⇒(route_t{t ↦ {1 ↦ sortie_arret(arret_t(t))}})(t0)(i) ↦ (route_t{t ↦ {1 ↦ sortie_arret(arret_t(t))}})(t0)(i+1)∈Reseau" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv6"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#2"/>
@@ -164,7 +164,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#quitter_arret\/inv6\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP|org.eventb.core.poPredicate#PRD5"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="quitter_arret/act6/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of action" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="quitter_arret/act6/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of action" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_lep"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="t∈dom(arret_t)∧arret_t∈TRAINS ⇸ ARRETS∧arret_t(t)∈dom(sortie_arret)∧sortie_arret∈ARRETS ⇸ TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_qa|org.eventb.core.action#act_qa6"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_qa|org.eventb.core.action#act_qa6"/>
@@ -186,19 +186,19 @@
         <org.eventb.core.poPredicate name="PRD2" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(tete_t)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_qa|org.eventb.core.guard#grd_qa3"/>
         <org.eventb.core.poPredicate name="PRD3" org.eventb.core.predicate="sortie_arret(arret_t(t))∉ran(queue_t)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_qa|org.eventb.core.guard#grd_qa4"/>
     </org.eventb.core.poPredicateSet>
-    <org.eventb.core.poSequent name="affecter_route/grd4/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="affecter_route/grd4/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_leq)"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="1∈dom(r)∧r∈ℤ ⇸ TRONCONS∧t∈dom(tete_t)∧tete_t∈TRAINS ⇸ TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar|org.eventb.core.guard#grd_ar4"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar|org.eventb.core.guard#grd_ar4"/>
         <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_leq)"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="affecter_route/grd5/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="affecter_route/grd5/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_leq*"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀i⦂ℤ·i∈1 ‥ n − 1⇒i∈dom(r)∧r∈ℤ ⇸ TRONCONS∧i+1∈dom(r)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar|org.eventb.core.guard#grd_ar5"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar|org.eventb.core.guard#grd_ar5"/>
         <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_leq*"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="affecter_route/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="affecter_route/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leq"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="route_len{t ↦ n}∈dom(tete_t) → ℕ1" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv2"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar"/>
@@ -206,7 +206,7 @@
         <org.eventb.core.poSelHint name="SEQHYT" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#affecter_route\/inv2\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD1"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="affecter_route/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="affecter_route/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leq"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="route_t{t ↦ r}∈dom(tete_t) → (ℕ1 ⇸ TRONCONS)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv3"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar"/>
@@ -214,7 +214,7 @@
         <org.eventb.core.poSelHint name="SEQHYT" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#affecter_route\/inv3\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD2"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="affecter_route/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="affecter_route/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leq"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS·t0∈dom(tete_t)⇒(route_t{t ↦ r})(t0)∈1 ‥ (route_len{t ↦ n})(t0) → TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv4"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar"/>
@@ -222,7 +222,7 @@
         <org.eventb.core.poSelHint name="SEQHYT" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#affecter_route\/inv4\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_=|org.eventb.core.poPredicate#PRD3"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="affecter_route/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="affecter_route/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leq"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS·t0∈dom(tete_t)⇒(route_t{t ↦ r})(t0)(1)=tete_t(t0)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv5"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar"/>
@@ -230,7 +230,7 @@
         <org.eventb.core.poSelHint name="SEQHYT" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#affecter_route\/inv5\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_&gt;|org.eventb.core.poPredicate#PRD4"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="affecter_route/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="affecter_route/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_leq"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS,i⦂ℤ·t0∈dom(tete_t)∧i∈1 ‥ (route_len{t ↦ n})(t0) − 1⇒(route_t{t ↦ r})(t0)(i) ↦ (route_t{t ↦ r})(t0)(i+1)∈Reseau" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv6"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar"/>
@@ -256,19 +256,19 @@
     <org.eventb.core.poPredicateSet name="EVTALLHYProute_leq" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_leq*" org.eventb.core.poStamp="0">
         <org.eventb.core.poPredicate name="PRD4" org.eventb.core.predicate="∀i⦂ℤ·i∈1 ‥ n − 1⇒r(i) ↦ r(i+1)∈Reseau" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ar|org.eventb.core.guard#grd_ar5"/>
     </org.eventb.core.poPredicateSet>
-    <org.eventb.core.poSequent name="entrer_troncon/grd3/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/grd3/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_ler)"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="t∈dom(route_len)∧route_len∈TRAINS ⇸ ℤ" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_et|org.eventb.core.guard#grd_et3"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_et|org.eventb.core.guard#grd_et3"/>
         <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_ler)"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/grd4/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/grd4/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_ler*"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="t∈dom(route_t)∧route_t∈TRAINS ⇸ ℙ(ℤ × TRONCONS)∧2∈dom(route_t(t))∧route_t(t)∈ℤ ⇸ TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_et|org.eventb.core.guard#grd_et4"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_et|org.eventb.core.guard#grd_et4"/>
         <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_ler*"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/inv1/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/inv1/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="dest_t∈dom(tete_t{t ↦ tr}) → ARRETS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv1"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#0"/>
@@ -277,7 +277,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_troncon\/inv1\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD0"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="route_len{t ↦ route_len(t) − 1}∈dom(tete_t{t ↦ tr}) → ℕ1" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv2"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#0"/>
@@ -286,7 +286,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_troncon\/inv2\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD1"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="route_t{t ↦ {i⦂ℤ,j⦂TRONCONS·i∈1 ‥ route_len(t) − 1∧j=route_t(t)(i+1) ∣ i ↦ j}}∈dom(tete_t{t ↦ tr}) → (ℕ1 ⇸ TRONCONS)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv3"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#0"/>
@@ -295,7 +295,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_troncon\/inv3\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD2"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS·t0∈dom(tete_t{t ↦ tr})⇒(route_t{t ↦ {i⦂ℤ,j⦂TRONCONS·i∈1 ‥ route_len(t) − 1∧j=route_t(t)(i+1) ∣ i ↦ j}})(t0)∈1 ‥ (route_len{t ↦ route_len(t) − 1})(t0) → TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv4"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#0"/>
@@ -304,7 +304,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_troncon\/inv4\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_=|org.eventb.core.poPredicate#PRD3"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS·t0∈dom(tete_t{t ↦ tr})⇒(route_t{t ↦ {i⦂ℤ,j⦂TRONCONS·i∈1 ‥ route_len(t) − 1∧j=route_t(t)(i+1) ∣ i ↦ j}})(t0)(1)=(tete_t{t ↦ tr})(t0)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv5"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#0"/>
@@ -313,7 +313,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_troncon\/inv5\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_&gt;|org.eventb.core.poPredicate#PRD4"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS,i⦂ℤ·t0∈dom(tete_t{t ↦ tr})∧i∈1 ‥ (route_len{t ↦ route_len(t) − 1})(t0) − 1⇒(route_t{t ↦ {i⦂ℤ,j⦂TRONCONS·i∈1 ‥ route_len(t) − 1∧j=route_t(t)(i+1) ∣ i ↦ j}})(t0)(i) ↦ (route_t{t ↦ {i⦂ℤ,j⦂TRONCONS·i∈1 ‥ route_len(t) − 1∧j=route_t(t)(i+1) ∣ i ↦ j}})(t0)(i+1)∈Reseau" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv6"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#0"/>
@@ -322,7 +322,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_troncon\/inv6\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP|org.eventb.core.poPredicate#PRD5"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/grd3/GRD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Guard strengthening (split)" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/grd3/GRD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Guard strengthening (split)" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="tete_t(t) ↦ tr∈Reseau" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#0|org.eventb.core.guard#+"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#0"/>
@@ -330,13 +330,13 @@
         <org.eventb.core.poSource name="SEQHYT" org.eventb.core.poRole="CONCRETE" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_et"/>
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_troncon\/grd3\/GRD|org.eventb.core.poPredicateSet#SEQHYP"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/act2/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of action" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/act2/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of action" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="t∈dom(route_len)∧route_len∈TRAINS ⇸ ℤ" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_et|org.eventb.core.action#act_et2"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_et|org.eventb.core.action#act_et2"/>
         <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_troncon/act3/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of action" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_troncon/act3/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of action" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_ler"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀i⦂ℤ·t∈dom(route_len)∧route_len∈TRAINS ⇸ ℤ∧(i∈1 ‥ route_len(t) − 1⇒t∈dom(route_t)∧route_t∈TRAINS ⇸ ℙ(ℤ × TRONCONS)∧i+1∈dom(route_t(t))∧route_t(t)∈ℤ ⇸ TRONCONS)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_et|org.eventb.core.action#act_et3"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_et|org.eventb.core.action#act_et3"/>
@@ -369,13 +369,13 @@
         <org.eventb.core.poPredicate name="PRD0" org.eventb.core.predicate="t∈dom(tete_t)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_lt|org.eventb.core.guard#grd_lt1"/>
         <org.eventb.core.poPredicate name="PRD1" org.eventb.core.predicate="queue_t(t)≠tete_t(t)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_lt|org.eventb.core.guard#grd_lt2"/>
     </org.eventb.core.poPredicateSet>
-    <org.eventb.core.poSequent name="entrer_arret/grd3/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_arret/grd3/WD" org.eventb.core.accurate="true" org.eventb.core.poDesc="Well-definedness of Guard" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_let)"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="t∈dom(dest_t)∧dest_t∈TRAINS ⇸ ARRETS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ea|org.eventb.core.guard#grd_ea3"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.event#evt_ea|org.eventb.core.guard#grd_ea3"/>
         <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTHYProute_let)"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_arret/inv1/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_arret/inv1/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_let"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="{t} ⩤ dest_t∈dom({t} ⩤ tete_t) → ARRETS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv1"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#3"/>
@@ -384,7 +384,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_arret\/inv1\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD0"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_arret/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_arret/inv2/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_let"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="{t} ⩤ route_len∈dom({t} ⩤ tete_t) → ℕ1" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv2"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#3"/>
@@ -393,7 +393,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_arret\/inv2\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD1"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_arret/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_arret/inv3/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_let"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="{t} ⩤ route_t∈dom({t} ⩤ tete_t) → (ℕ1 ⇸ TRONCONS)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv3"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#3"/>
@@ -402,7 +402,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_arret\/inv3\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_;|org.eventb.core.poPredicate#PRD2"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_arret/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_arret/inv4/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_let"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS·t0∈dom({t} ⩤ tete_t)⇒({t} ⩤ route_t)(t0)∈1 ‥ ({t} ⩤ route_len)(t0) → TRONCONS" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv4"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#3"/>
@@ -411,7 +411,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_arret\/inv4\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_=|org.eventb.core.poPredicate#PRD3"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_arret/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_arret/inv5/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_let"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS·t0∈dom({t} ⩤ tete_t)⇒({t} ⩤ route_t)(t0)(1)=({t} ⩤ tete_t)(t0)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv5"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#3"/>
@@ -420,7 +420,7 @@
         <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poSequent#entrer_arret\/inv5\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
         <org.eventb.core.poSelHint name="SEQHYV" org.eventb.core.poSelHintFst="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_&gt;|org.eventb.core.poPredicate#PRD4"/>
     </org.eventb.core.poSequent>
-    <org.eventb.core.poSequent name="entrer_arret/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="1">
+    <org.eventb.core.poSequent name="entrer_arret/inv6/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#EVTALLHYProute_let"/>
         <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="∀t0⦂TRAINS,i⦂ℤ·t0∈dom({t} ⩤ tete_t)∧i∈1 ‥ ({t} ⩤ route_len)(t0) − 1⇒({t} ⩤ route_t)(t0)(i) ↦ ({t} ⩤ route_t)(t0)(i+1)∈Reseau" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv6"/>
         <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="ABSTRACT" org.eventb.core.source="/Projet_Ferroviaire/Mch_1.bum|org.eventb.core.machineFile#Mch_1|org.eventb.core.event#3"/>
@@ -458,7 +458,7 @@
     <org.eventb.core.poPredicateSet name="HYPCtx_&gt;" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_=" org.eventb.core.poStamp="0">
         <org.eventb.core.poPredicate name="PRD4" org.eventb.core.predicate="∀t⦂TRAINS·t∈dom(tete_t)⇒route_t(t)(1)=tete_t(t)" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv5"/>
     </org.eventb.core.poPredicateSet>
-    <org.eventb.core.poPredicateSet name="ALLHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_&gt;" org.eventb.core.poStamp="1">
+    <org.eventb.core.poPredicateSet name="ALLHYP" org.eventb.core.parentSet="/Projet_Ferroviaire/Mch_2.bpo|org.eventb.core.poFile#Mch_2|org.eventb.core.poPredicateSet#HYPCtx_&gt;" org.eventb.core.poStamp="5">
         <org.eventb.core.poPredicate name="PRD5" org.eventb.core.predicate="∀t⦂TRAINS,i⦂ℤ·t∈dom(tete_t)∧i∈1 ‥ route_len(t) − 1⇒route_t(t)(i) ↦ route_t(t)(i+1)∈Reseau" org.eventb.core.source="/Projet_Ferroviaire/Mch_2.bum|org.eventb.core.machineFile#Mch_2|org.eventb.core.invariant#inv6"/>
     </org.eventb.core.poPredicateSet>
 </org.eventb.core.poFile>

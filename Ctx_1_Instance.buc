@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.contextFile org.eventb.core.configuration="org.eventb.core.fwd;de.prob.symbolic.ctxBase" version="3">
+    <org.eventb.core.extendsContext name="'" org.eventb.core.target="Ctx_1"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="(" org.eventb.core.identifier="t1"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name=")" org.eventb.core.identifier="t2"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="*" org.eventb.core.identifier="t3"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="+" org.eventb.core.identifier="t4"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="," org.eventb.core.identifier="tr1"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="-" org.eventb.core.identifier="tr2"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="." org.eventb.core.identifier="a1"/>
+    <org.eventb.core.constant de.prob.symbolic.symbolicAttribute="false" name="/" org.eventb.core.identifier="a2"/>
+    <org.eventb.core.axiom name="0" org.eventb.core.label="axm1" org.eventb.core.predicate="partition(TRONCONS, {t1}, {t2}, {t3}, {t4})"/>
+    <org.eventb.core.axiom name="1" org.eventb.core.label="axm2" org.eventb.core.predicate="partition(TRAINS, {tr1}, {tr2})"/>
+    <org.eventb.core.axiom name="2" org.eventb.core.label="axm3" org.eventb.core.predicate="partition(ARRETS, {a1}, {a2})"/>
+    <org.eventb.core.axiom name="3" org.eventb.core.label="axm4" org.eventb.core.predicate="Reseau = {t1 ↦ t2, t2 ↦ t3, t3 ↦ t4, t4 ↦ t1}"/>
+    <org.eventb.core.axiom name="4" org.eventb.core.label="axm5" org.eventb.core.predicate="sortie_arret = {a1 ↦ t1, a2 ↦ t3}"/>
+    <org.eventb.core.axiom name="5" org.eventb.core.label="axm6" org.eventb.core.predicate="entree_arret = {a1 ↦ t4, a2 ↦ t2}"/>
+</org.eventb.core.contextFile>
